@@ -4,7 +4,9 @@ DragonScout is the scouting app developed by ARC#6014.
 
 DragonScout was developed as an online-first scouting app. It was developed for teams like ourselves, that struggle with organization during scouting.
 
-What DragonScout has to offer:
+
+
+### What DragonScout has to offer:
 - Match & Pit scouting with Image uploads
 - Our custom scouting pools system synced with a scouting rotation tracking system.
 - TBA API integration
