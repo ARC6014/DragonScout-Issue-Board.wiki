@@ -26,3 +26,4 @@ We recommend that both parameters are turned on for the best experience:
 - Enforce TBA checks & verifies fields using data from [The Blue Alliance](https://www.thebluealliance.com/). Teams may consider turning this setting off for use during offseason events, testing or offline use.
 - Enforce RCID helps standardize user names. It is in the format sssnnn.yy, where sss and nnn are the first three letters of your surname and name respectively, and yy is your graduation year. John Doe graduating in 2027 would use doejoh.27 as their username. We chose this convention as it mimic our schools id system.
 
+## Admin Panel
