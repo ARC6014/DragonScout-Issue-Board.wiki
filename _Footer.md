@@ -1,5 +1,4 @@
 ### Quick Links:
-
 [Admin Panel](https://dspanel.arc6014.com/) \
 [Template Sheet](https://docs.google.com/spreadsheets/d/1hxNmsCTB0lQDinNs7tzR3NmLKXHKhYQGOwHvKN0qjMk/edit?gid=124078304#gid=124078304) \
 [Android APK](https://github.com/ARC6014/DragonScout-Issue-Board/releases) \
