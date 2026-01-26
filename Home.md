@@ -1,4 +1,4 @@
-Welcome to the DragonScout wiki!
+### Welcome to the DragonScout wiki!
 
 DragonScout is the scouting app developed by ARC#6014.
 
