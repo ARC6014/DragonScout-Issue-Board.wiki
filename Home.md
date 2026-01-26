@@ -14,4 +14,4 @@ DragonScout was developed as an online-first scouting app. It was developed for 
 - A fully fledged [admin panel](https://dspanel.arc6014.com/) for scouter tracking & data analysis
 - A completely customizable configuration system where scouting interfaces, data fields and analysis functionality are all controlled by a single JSON file
 - Offline capabilities (QR Code Scouting)
-- An active developer team ready to provide support on Github or CD.
+- An active developer team ready to provide support on Github and CD.
