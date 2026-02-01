@@ -1,5 +1,7 @@
 Below is a quick guide to set up DragonScout for your team.
 
+This guide is also available as a youtube video: https://www.youtube.com/watch?v=MrW4MlNTM9U
+
 ## Important Notes
 1. Dragonscout updates its sheet cache every 3 minutes. This duration is in place due to the google sheets api rate limit.
 
