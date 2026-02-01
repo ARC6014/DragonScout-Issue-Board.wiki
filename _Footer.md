@@ -6,7 +6,7 @@
 [IOS Appstore](https://apps.apple.com/app/dragonscout/id6579583259) \
 [Web Interface](https://ds.arc6014.com/) \
 [Bug Reports & Feature Suggestions](https://github.com/ARC6014/DragonScout-Issue-Board/issues) \
-[Chief Delphi Thread](https://www.chiefdelphi.com/t/introducing-scouting-pools/481652)
+[Chief Delphi Thread](https://www.chiefdelphi.com/t/dragonscout-for-rebuilt-online-scouting-with-scouting-pools/513342)
 
 
 Created by Eren Kural & Mehmet Reşat Halıcı of ARC#6014
