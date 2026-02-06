@@ -24,9 +24,3 @@ Check out [Quick-Start](https://github.com/ARC6014/DragonScout-Issue-Board/wiki/
 Scouting pools is one of the key features of DragonScout
 
 As the name suggests, it is a system where all scouters are put together in a pool that is linked to with spreadsheet. It enables people using the app and scouting leads on the admin panel to track who is scouting (or preparing to scout) which team. That way, scouting leads can easily coordinate scouting and make sure every robot on the field is going to get scouted. In a way, it is multiplayer Scouting.
-
-### Custom Configs
-
-The configuration tab in the admin panel offers an easy way to tailor the scouting interface to your team's needs. We also provide a JSON schema to validate your config against. The easiest way to use a custom config is creating one through the admin panel right after you duplicate the template spreadsheet, before you initialize the spreadsheet or do any scouting.
-
-If you want to change your config after you’ve initialized your spreadsheet through the admin panel or through starting scouting (basically if your spreadsheet has headers), you’ll need to clean the original individual sheets (match, pit, etc.) and reinitialize the spreadsheet. You can rename your old sheets to save your data. However, we don’t recommend changing configs after starting scouting as the app uses your current configuration for headers and analysis. If you really need to, you can consider organizing your old data to match the new headers after reinitialization. 
