@@ -17,7 +17,7 @@ This guide is also available as a youtube video: https://www.youtube.com/watch?v
 - dragonscout1@arc6014robert.iam.gserviceaccount.com
 - dragonscout2@arc6014robert.iam.gserviceaccount.com
 
-**4. (Optional) [Customize your scouting flow](https://github.com/ARC6014/DragonScout-Issue-Board/wiki/Creating-A-Custom-Scouting-Flow). **
+**4. (Optional) [Customize your scouting flow](https://github.com/ARC6014/DragonScout-Issue-Board/wiki/Creating-A-Custom-Scouting-Flow).**
 
 Congratulations! You are ready to use DragonScout
 
