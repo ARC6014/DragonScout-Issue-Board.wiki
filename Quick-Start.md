@@ -10,6 +10,7 @@ This guide is also available as a youtube video: https://www.youtube.com/watch?v
 **1. Create a copy of the [template sheet](https://docs.google.com/spreadsheets/d/1hxNmsCTB0lQDinNs7tzR3NmLKXHKhYQGOwHvKN0qjMk) for your team.**
 
 **2. Adjust parameters `Year` and `Eventkey` in the `Data` sheet.**
+
 - You can obtain your event key by searching for your event on tba. [Example](https://www.thebluealliance.com/event/2025tuis)
 
 **3. Share your spreadsheet with the following Google Service Accounts:**
@@ -18,6 +19,8 @@ This guide is also available as a youtube video: https://www.youtube.com/watch?v
 - dragonscout2@arc6014robert.iam.gserviceaccount.com
 
 **4. (Optional) [Customize your scouting flow](https://github.com/ARC6014/DragonScout-Issue-Board/wiki/Creating-A-Custom-Scouting-Flow).**
+
+- We recommend you do not change your scouting flow after your sheet is initialized, so if you plan on using a custom configuration, at least read this guide before proceeding.
 
 Congratulations! You are ready to use DragonScout
 
